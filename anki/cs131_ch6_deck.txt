@@ -1,0 +1,67 @@
+Product Rule	The number of ways to do a procedure consisting of two tasks is the product of the number of ways to do the first task and the number of ways to do the second task. If task 1 has [$$]\displaystyle n_1[/$$] ways and task 2 has [$$]\displaystyle n_2[/$$] ways, total is [$$]\displaystyle n_1 \cdot n_2[/$$] ways.	discrete-math counting
+
+Sum Rule	The number of ways to do a task in one of two mutually exclusive ways is the sum of the number of ways to do each. If [$$]\displaystyle A_1[/$$] and [$$]\displaystyle A_2[/$$] are disjoint, then [$$]\displaystyle |A_1 \cup A_2| = |A_1| + |A_2|[/$$].	discrete-math counting
+
+Subtraction Rule	Also called inclusion-exclusion. The number of ways to do a task that can be done in [$$]\displaystyle n_1[/$$] or [$$]\displaystyle n_2[/$$] ways is [$$]\displaystyle n_1 + n_2[/$$] minus the number of ways common to both. For sets: [$$]\displaystyle |A_1 \cup A_2| = |A_1| + |A_2| - |A_1 \cap A_2|[/$$].	discrete-math counting
+
+Division Rule	There are [$$]\displaystyle n/d[/$$] ways to do a task if it can be done in [$$]\displaystyle n[/$$] ways, and for every way [$$]\displaystyle w[/$$], exactly [$$]\displaystyle d[/$$] of the [$$]\displaystyle n[/$$] ways correspond to way [$$]\displaystyle w[/$$].	discrete-math counting
+
+Pigeonhole Principle	When more than [$$]\displaystyle k[/$$] objects are placed in [$$]\displaystyle k[/$$] boxes, there must be at least one box containing more than one object.	discrete-math pigeonhole
+
+Generalized Pigeonhole Principle	When [$$]\displaystyle N[/$$] objects are placed into [$$]\displaystyle k[/$$] boxes, there must be at least one box containing at least [$$]\displaystyle \lceil N/k \rceil[/$$] objects.	discrete-math pigeonhole
+
+Permutation	An ordered arrangement of distinct objects. An r-permutation is an ordered arrangement of [$$]\displaystyle r[/$$] elements from a set.	discrete-math permutations
+
+r-Permutation Formula	The number of r-permutations of a set with [$$]\displaystyle n[/$$] elements is [$$]\displaystyle P(n,r) = \frac{n!}{(n-r)!} = n(n-1)(n-2)\cdots(n-r+1)[/$$].	discrete-math permutations
+
+Combination	An unordered selection of [$$]\displaystyle r[/$$] elements from a set. It is simply a subset with [$$]\displaystyle r[/$$] elements, also called an r-combination.	discrete-math combinations
+
+r-Combination Formula	The number of r-combinations of a set with [$$]\displaystyle n[/$$] elements is [$$]\displaystyle C(n,r) = \binom{n}{r} = \frac{n!}{r!(n-r)!}[/$$].	discrete-math combinations
+
+Binomial Coefficient	Another name for [$$]\displaystyle C(n,r)[/$$] or [$$]\displaystyle \binom{n}{r}[/$$], representing the number of ways to choose [$$]\displaystyle r[/$$] objects from [$$]\displaystyle n[/$$] objects.	discrete-math combinations
+
+Binomial Theorem	For any real numbers [$$]\displaystyle x[/$$] and [$$]\displaystyle y[/$$] and nonnegative integer [$$]\displaystyle n[/$$]: [$$]\displaystyle (x+y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k[/$$].	discrete-math binomial
+
+Pascal's Identity	For positive integers [$$]\displaystyle n[/$$] and [$$]\displaystyle k[/$$] with [$$]\displaystyle n \geq k[/$$]: [$$]\displaystyle \binom{n+1}{k} = \binom{n}{k-1} + \binom{n}{k}[/$$]. This identity is the basis for Pascal's triangle.	discrete-math binomial
+
+Pascal's Triangle	A triangular array where row [$$]\displaystyle n[/$$] contains binomial coefficients [$$]\displaystyle \binom{n}{k}[/$$] for [$$]\displaystyle k=0,1,\ldots,n[/$$]. Each entry equals the sum of the two entries directly above it.	discrete-math binomial
+
+Permutations with Repetition	The number of r-permutations of a set with [$$]\displaystyle n[/$$] elements when repetition is allowed is [$$]\displaystyle n^r[/$$].	discrete-math permutations repetition
+
+Combinations with Repetition	The number of r-combinations from a set with [$$]\displaystyle n[/$$] elements when repetition is allowed is [$$]\displaystyle C(n+r-1, r) = \binom{n+r-1}{r} = \frac{(n+r-1)!}{r!(n-1)!}[/$$].	discrete-math combinations repetition
+
+Permutations with Indistinguishable Objects	The number of permutations of [$$]\displaystyle n[/$$] objects where there are [$$]\displaystyle n_i[/$$] indistinguishable objects of type [$$]\displaystyle i[/$$] for [$$]\displaystyle i=1,2,\ldots,k[/$$] is [$$]\displaystyle \frac{n!}{n_1! \cdot n_2! \cdot \ldots \cdot n_k!}[/$$].	discrete-math permutations
+
+Multinomial Coefficient	Denoted [$$]\displaystyle C(n; n_1, n_2, \ldots, n_m) = \frac{n!}{n_1! n_2! \cdots n_m!}[/$$] where [$$]\displaystyle n_1 + n_2 + \cdots + n_m = n[/$$]. Counts ways to partition [$$]\displaystyle n[/$$] objects into groups of specified sizes.	discrete-math multinomial
+
+Vandermonde's Identity	For nonnegative integers [$$]\displaystyle m, n, r[/$$] with [$$]\displaystyle r[/$$] not exceeding either [$$]\displaystyle m[/$$] or [$$]\displaystyle n[/$$]: [$$]\displaystyle \binom{m+n}{r} = \sum_{k=0}^{r} \binom{m}{r-k}\binom{n}{k}[/$$].	discrete-math binomial identity
+
+Hockey Stick Identity	For positive integers [$$]\displaystyle n[/$$] and [$$]\displaystyle r[/$$]: [$$]\displaystyle \sum_{k=0}^{r} \binom{n+k}{k} = \binom{n+r+1}{r}[/$$].	discrete-math binomial identity
+
+Sum of Binomial Coefficients	For nonnegative integer [$$]\displaystyle n[/$$]: [$$]\displaystyle \sum_{k=0}^{n} \binom{n}{k} = 2^n[/$$]. This counts all subsets of an n-element set.	discrete-math binomial identity
+
+Alternating Sum of Binomial Coefficients	For positive integer [$$]\displaystyle n[/$$]: [$$]\displaystyle \sum_{k=0}^{n} (-1)^k \binom{n}{k} = 0[/$$].	discrete-math binomial identity
+
+Distributing Distinguishable Objects into Distinguishable Boxes	The number of ways to distribute [$$]\displaystyle n[/$$] distinguishable objects into [$$]\displaystyle k[/$$] distinguishable boxes so that [$$]\displaystyle n_i[/$$] objects are placed in box [$$]\displaystyle i[/$$] equals [$$]\displaystyle \frac{n!}{n_1! n_2! \cdots n_k!}[/$$].	discrete-math distribution
+
+Distributing Indistinguishable Objects into Distinguishable Boxes	The number of ways to place [$$]\displaystyle r[/$$] indistinguishable objects into [$$]\displaystyle n[/$$] distinguishable boxes equals [$$]\displaystyle C(n+r-1, r)[/$$].	discrete-math distribution
+
+Combinatorial Proof	A proof technique that establishes an identity by showing that both sides count the same objects in different ways, rather than using algebraic manipulation.	discrete-math proof-technique
+
+Stars and Bars Method	A technique for counting combinations with repetition by representing objects as stars and separators between categories as bars. Used to find [$$]\displaystyle C(n+r-1, r)[/$$].	discrete-math technique
+
+Ramsey Theory	The study of conditions under which order must appear in mathematical structures. Example: in any group of 6 people, there are either 3 mutual friends or 3 mutual enemies.	discrete-math theory
+
+Strictly Increasing Subsequence	A subsequence where each term is larger than the one that precedes it.	discrete-math sequences
+
+Strictly Decreasing Subsequence	A subsequence where each term is smaller than the one that precedes it.	discrete-math sequences
+
+Subsequence Length Theorem	Every sequence of [$$]\displaystyle n^2 + 1[/$$] distinct real numbers contains a subsequence of length [$$]\displaystyle n+1[/$$] that is either strictly increasing or strictly decreasing.	discrete-math pigeonhole sequences
+
+Dirichlet Drawer Principle	Another name for the pigeonhole principle, named after mathematician G. Lejeune Dirichlet.	discrete-math pigeonhole
+
+Lexicographic Order	Dictionary order for sequences or arrangements. Used in algorithms for generating permutations and combinations systematically.	discrete-math algorithms
+
+Symmetry Property of Binomial Coefficients	For nonnegative integers [$$]\displaystyle n[/$$] and [$$]\displaystyle r[/$$] with [$$]\displaystyle 0 \leq r \leq n[/$$]: [$$]\displaystyle \binom{n}{r} = \binom{n}{n-r}[/$$].	discrete-math binomial
+
+Corollary from Pigeonhole Principle	A function from a set with [$$]\displaystyle k+1[/$$] or more elements to a set with [$$]\displaystyle k[/$$] elements is not one-to-one.	discrete-math pigeonhole functions

@@ -1,0 +1,155 @@
+# CS131
+
+Proposition	A declarative sentence that is either true or false, but not both <br><b>Examples</b>: "2 + 2 = 4" (true), "The sky is green" (false) 	discrete math logic
+
+Truth Table	A table showing truth values of compound propositions for all possible combinations of truth values of component propositions<br><b>Purpose</b>: Systematically determine truth values and logical equivalences 	discrete math propositional logic
+
+Logical Operators	Symbols used to combine propositions into compound propositions <br><b>Main Types</b>: ¬ (NOT), ∧ (AND), ∨ (OR), ⊕ (XOR), → (conditional), ↔ (biconditional) 	discrete math() propositional logic
+
+De Morgan's Laws	Fundamental logical equivalences for negating conjunctions and disjunctions <br><b>Laws</b>: ¬(p ∧ q) ≡ ¬p ∨ ¬q and ¬(p ∨ q) ≡ ¬p ∧ ¬q <br><b>Application</b>: Used to find negations of compound statements 	discrete math Augustus De Morgan
+
+Conditional Statement	A proposition of the form p → q ("if p, then q") <br><b>Truth Condition</b>: False only when hypothesis p is true and conclusion q is false <br><b>Related Forms</b>: Contrapositive (¬q → ¬p), Converse (q → p), Inverse (¬p → ¬q) 	discrete math propositional logic
+
+Tautology	A compound proposition that is always true regardless of truth values of variables <br><b>Example</b>: p ∨ ¬p (always true) <br><b>Use</b>: Important in proving logical equivalences and validating arguments 	discrete math propositional logic tautology(
+
+Contradiction	A compound proposition that is always false regardless of truth values of variables <br><b>Example</b>: p ∧ ¬p (always false) <br><b>Use</b>: Used to prove statements by contradiction 	discrete math(
+
+##Logical Equivalence	Two propositions are logically equivalent if they have the same truth values for all possible truth value assignments<br><b>Notation</b>: p ≡ q means p and q are logically equivalent <br><b>Test</b>: p ≡ q if and only if p ↔ q is a tautology 	discrete math
+
+Satisfiability	A compound proposition is satisfiable if there exists at least one assignment of truth values that makes it true <br><b>Types</b>: Satisfiable (at least one solution), Unsatisfiable (no solutions) <br><b>Applications</b>: n-Queens problem, Sudoku puzzles, circuit design 	discrete math
+
+Boolean Algebra	<b>Definition</b>: Mathematical structure dealing with binary values and logical operations <br><b>Operations</b>: AND (∧), OR (∨), NOT (¬) corresponding to multiplication, addition, complement <br><b>Applications</b>: Digital circuits, computer hardware design, bit manipulation 	discrete math
+
+Predicate	A statement containing variables that becomes a proposition when variables are assigned specific values <br><b>Notation</b>: P(x), Q(x,y) where x,y are variables <br><b>Domain</b>: Set of all possible values for the variables 	discrete math
+
+Universal Quantifier	∀x P(x) means "for all x in the domain, P(x) is true" <br><b>Symbol</b>: ∀ (inverted A for "All") <br><b>Negation</b>: ¬∀x P(x) ≡ ∃x ¬P(x) 	discrete math
+
+Existential Quantifier	∃x P(x) means "there exists an x in the domain such that P(x) is true" <br><b>Symbol</b>: ∃ (backwards E for "Exists") <br><b>Negation</b>: ¬∃x P(x) ≡ ∀x ¬P(x) 	discrete math
+
+Negation	¬p NOT<br>Opposite of p<br><br>eg [$$]<br>eg[/$$]	discrete math
+
+Conjunction	p ∧ q AND<br>True when both p and q are true<br>\wedge [$$]\wedge[/$$]	discrete math
+
+Disjunction	p ∨ q OR (inclusive)<br>False only when both p and q are false<br>\vee [$$]\vee[/$$]	discrete math
+
+Exclusive Or	p ⊕ q XOR<br>True when exactly one of p or q is true<br>\oplus [$$]\oplus[/$$]	discrete math
+
+Conditional / Implies	p → q IF-THEN<br>False only when p is true and q is false<br>\longrightarrow [$$]\longrightarrow[/$$]	discrete math
+
+Biconditional	p ↔ q IF AND ONLY IF<br>True when p and q have same truth values<br>\longleftrightarrow [$$]\longleftrightarrow[/$$]	discrete math
+
+Not Truth Table	<table><thead><tr><th>p</th><th>q</th><th>¬p</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>F</td></tr><tr><td>T</td><td>F</td><td>F</td></tr><tr><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>T</td></tr></tbody></table>	discrete math
+
+AND Truth Table	<table><thead><tr><th>p</th><th>q</th><th>p ∧ q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td></tr><tr><td>F</td><td>T</td><td>F</td></tr><tr><td>F</td><td>F</td><td>F</td></tr></tbody></table>	discrete math
+
+OR Truth Table	<table><thead><tr><th>p</th><th>q</th><th>p ∨ q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>F</td></tr></tbody></table>	discrete math
+
+XOR truth table	<table><thead><tr><th>p</th><th>q</th><th>p ⊕ q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>F</td></tr><tr><td>T</td><td>F</td><td>T</td></tr><tr><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>F</td></tr></tbody></table>	discrete math
+
+Conditional / Implies Truth Table	<table><thead><tr><th>p</th><th>q</th><th>p → q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td></tr><tr><td>F</td><td>T</td><td>T</td></tr><tr><td>F</td><td>F</td><td>T</td></tr></tbody></table>	discrete math
+
+Biconditional Truth Table	<table><thead><tr><th>p</th><th>q</th><th>p ↔ q</th></tr></thead><tbody><tr><td>T</td><td>T</td><td>T</td></tr><tr><td>T</td><td>F</td><td>F</td></tr><tr><td>F</td><td>T</td><td>F</td></tr><tr><td>F</td><td>F</td><td>T</td></tr></tbody></table>	discrete math
+
+Hypothesis/Antecedent	p in p → q	discrete math
+
+Conclusion/Consequent	q in p → q	discrete math
+
+Contrapositive	¬q → ¬p (equivalent to original)	discrete math
+
+Converse	q → p (not equivalent)	discrete math
+
+Inverse	¬p → ¬q (not equivalent)	discrete math
+
+Operator Precedence	1. ¬ (highest precedence)<br>2. ∧<br>3. ∨<br>4. →<br>5. ↔ (lowest precedence)	discrete math
+
+Tautology	Always true (e.g., p ∨ ¬p)	discrete math
+
+Contradiction	Always false (e.g., p ∧ ¬p)	discrete math
+
+Contingency	Neither tautology nor contradiction	discrete math
+
+Logical Equivalence	p ≡ q means p ↔ q is a tautology	discrete math
+
+Identity Laws	p ∧ T ≡ p<br> p ∨ F ≡ p	discrete math
+
+Domination Laws	p ∨ T ≡ T<br> p ∧ F ≡ F	discrete math
+
+Idempotent Laws	p ∨ p ≡ p<br> p ∧ p ≡ p	discrete math
+
+Double Negation	¬(¬p) ≡ p	discrete math
+
+Commutative Laws	p ∨ q ≡ q ∨ p<br> p ∧ q ≡ q ∧ p	discrete math
+
+Associative Laws	(p ∨ q) ∨ r ≡ p ∨ (q ∨ r)<br> (p ∧ q) ∧ r ≡ p ∧ (q ∧ r)	discrete math
+
+Distributive Laws	p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r)<br> p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)	discrete math
+
+De Morgan's Laws	¬(p ∧ q) ≡ ¬p ∨ ¬q<br> ¬(p ∨ q) ≡ ¬p ∧ ¬q	discrete math
+
+Absorption Laws	p ∨ (p ∧ q) ≡ p<br> p ∧ (p ∨ q) ≡ p	discrete math
+
+Negation Laws	p ∨ ¬p ≡ T<br> p ∧ ¬p ≡ F	discrete math
+
+Conditional-Disjunction Equivalence	p → q ≡ ¬p ∨ q	discrete math
+
+Contrapositive Equivalence	p → q ≡ ¬q → ¬p	discrete math
+
+Conditional Equivalence	¬(p → q) ≡ p ∧ ¬q	discrete math
+
+Biconditional Equivalences	p ↔ q ≡ (p → q) ∧ (q → p)<br>p ↔ q ≡ (p ∧ q) ∨ (¬p ∧ ¬q)	discrete math
+
+Universal Quantifier (∀)	"for all" [$$]\forall[/$$]<br>∀x P(x): P(x) is true for all x in domain	discrete math
+
+Existential Quantifier (∃)	 "there exists" [$$]\exists[/$$]<br>- ∃x P(x): P(x) is true for at least one x in domain	discrete math
+
+Order of Quantifiers: ∀x∃y vs ∃x∀y	The order of quantifiers significantly affects meaning:<br>- ∀x∃y P(x,y): "For every x, there exists some y such that P(x,y)"<br>- ∃x∀y P(x,y): "There exists some x such that for all y, P(x,y)"<br>These statements are generally NOT equivalent.	discrete-math
+
+Negation of ∀x∀y P(x,y)	The negation is: ∃x∃y ¬P(x,y)<br>"There exists an x and there exists a y such that P(x,y) is false"<br>To negate nested quantifiers: flip each quantifier (∀↔∃) and negate the predicate.	#discrete-math
+
+Modus Ponens	A fundamental rule of inference:<br>- Premises: p, p→q  <br>- Conclusion: ∴ q<br>If p is true and "p implies q" is true, then q must be true.<br>[$$]\displaystyle \frac{p, \quad p \rightarrow q}{q}[/$$]	#discrete-math 
+
+Modus Tollens	Rule of inference using contrapositive reasoning:<br>- Premises: ¬q, p→q<br>- Conclusion: ∴ ¬p<br>If q is false and "p implies q" is true, then p must be false.<br>[$$]\displaystyle \frac{\neg q, \quad p \rightarrow q}{\neg p}[/$$]	#discrete-math
+
+Universal Instantiation	Quantifier rule of inference:<br>- Premise: ∀x P(x)<br>- Conclusion: ∴ P(c)<br>If a property holds for all elements in the domain, then it holds for any specific element c.<br>[$$]\displaystyle \frac{\forall x \, P(x)}{P(c)}[/$$]	#discrete-math
+
+Existential Generalization	Quantifier rule of inference:<br>- Premise: P(c)<br>- Conclusion: ∴ ∃x P(x)<br>If a property holds for some specific element c, then there exists an element with that property.<br> $$\displaystyle \frac{P(c)}{\exists x \, P(x)}$$	#discrete-math
+
+Direct Proof Method	Proof technique for implications p→q:<br>1. Assume p is true (hypothesis)<br>2. Use definitions, axioms, and theorems<br>3. Derive q (conclusion) step by step<br>Most straightforward method when the implication is naturally structured.	#discrete-math
+
+Proof by Contrapositive	To prove p→q, instead prove ¬q→¬p:<br>1. Assume ¬q is true<br>2. Derive ¬p using logical steps<br>3. Conclude p→q is true<br>Since p→q ≡ ¬q→¬p, proving the contrapositive proves the original statement.	#discrete-math
+
+Proof by Contradiction	To prove a statement P:<br>1. Assume ¬P (negation of what you want to prove)<br>2. Derive a logical contradiction<br>3. Conclude P must be true<br>Also called "reductio ad absurdum" - reduction to absurdity.	#discrete-math
+
+Mathematical Induction - Base Case	The first step in proof by induction:<br>Prove P(n₀) is true for the initial value n₀.<br>This establishes that the property holds for at least one value in the domain.<br>[$$]\displaystyle P(n_0) \text{ is true}[/$$]	#discrete-math
+
+Mathematical Induction - Inductive Step	The second step in proof by induction:<br>Prove ∀k≥n₀ (P(k) → P(k+1))<br>Assume P(k) is true (inductive hypothesis), then prove P(k+1) is true.<br>[$$]\displaystyle \frac{P(k)}{P(k+1)}[/$$]	discrete-math
+
+Strong Induction	Enhanced form of mathematical induction:<br>- Base Case: Prove P(n₀)<br>- Inductive Step: Assume P(n₀), P(n₀+1), ..., P(k) all true, then prove P(k+1)<br>Use when P(k+1) depends on multiple previous cases, not just P(k).	discrete-math
+
+Well-Ordering Principle	Fundamental property of non-negative integers:<br> Every non-empty set of non-negative integers has a least element.<br>This principle is equivalent to mathematical induction and forms the foundation for many proofs about integers.	discrete-math
+
+Hypothetical Syllogism	Rule of inference for chaining implications:<br>- Premises: p→q, q→r<br>- Conclusion: ∴ p→r<br>If p implies q, and q implies r, then p implies r.<br>[$$]\displaystyle \frac{p \rightarrow q, \quad q \rightarrow r}{p \rightarrow r}[/$$]	discrete-math
+
+Disjunctive Syllogism	Rule of inference for elimination:<br>- Premises: p∨q, ¬p<br>- Conclusion: ∴ q<br>If "p or q" is true and p is false, then q must be true.<br>[$$]\displaystyle \frac{p \lor q, \quad \neg p}{q}[/$$]	discrete-math
+
+De Morgan's Laws for Quantifiers	Negation rules for quantified statements:<br>- ¬∀x P(x) ≡ ∃x ¬P(x)<br>- ¬∃x P(x) ≡ ∀x ¬P(x)<br>"Not all" is equivalent to "some are not"<br>"None exist" is equivalent to "all are not"<br>[$$]\displaystyle \neg \forall x \, P(x) \equiv \exists x \, \neg P(x)[/$$]	discrete-math
+
+Proof by Cases	Proof method using exhaustive case analysis:<br>1. Divide the domain into exhaustive, mutually exclusive cases<br>2. Prove the statement for each case<br>3. Conclude the statement holds for the entire domain<br>Useful when natural divisions exist (e.g., even/odd integers).	discrete-math
+
+Converse vs Contrapositive	For statement p→q:<br>- <b>Converse</b>: q→p (NOT logically equivalent)<br>- <b>Contrapositive</b>: ¬q→¬p (logically equivalent)<br>The contrapositive is always equivalent to the original, but the converse is not.	discrete-math
+
+Biconditional Statement	p↔q means "p if and only if q":<br>- p↔q ≡ (p→q) ∧ (q→p)<br>- True when p and q have the same truth value<br>- To prove: must prove both directions<br>[$$]\displaystyle p \leftrightarrow q \equiv (p \rightarrow q) \land (q \rightarrow p)[/$$]	discrete-math
+
+Vacuous Proof	Special case of direct proof:<br>When the hypothesis p is always false, p→q is vacuously true.<br>"If 0 = 1, then unicorns exist" is vacuously true because 0 ≠ 1.	discrete-math
+
+Trivial Proof	Special case of direct proof:<br>When the conclusion q is always true, p→q is trivially true.<br>"If it's raining, then 1 + 1 = 2" is trivially true because 1 + 1 = 2 regardless.	discrete-math
+
+Counterexample	Method to disprove universal statements:<br>To disprove ∀x P(x), find one element c where P(c) is false.<br>A single counterexample is sufficient to disprove a universal claim.	discrete-math
+
+Existential Instantiation	Quantifier rule of inference with restrictions:<br>- Premise: ∃x P(x)<br> - Conclusion: ∴ P(c) for some particular c<br>The constant c must be new to the proof and cannot be used to derive other existential statements.<br>[$$]\displaystyle \frac{\exists x \, P(x)}{P(c)}[/$$]	discrete-math
+
+Universal Generalization/Inference	Quantifier rule requiring arbitrary element:<br>- Premise: P(c) for arbitrary c<br>- Conclusion: ∴ ∀x P(x)<br>The element c must be arbitrary (not a specific chosen element) for the generalization to be valid.<br>[$$]\displaystyle \frac{P(c)}{\forall x \, P(x)}[/$$]	discrete-math
+
+Basic Rules of Inference	<table><tr><td>Rule Name</td><td>Form</td><td>Description</td></tr><tr><td>Modus Ponens</td><td>p, p→q ∴ q</td><td>If p is true and p implies q, then q is true</td></tr><tr><td>Modus Tollens</td><td>¬q, p→q ∴ ¬p</td><td>If q is false and p implies q, then p is false</td></tr><tr><td>Hypothetical Syllogism</td><td>p→q, q→r ∴ p→r</td><td>Chain of implications</td></tr><tr><td>Disjunctive Syllogism</td><td>p∨q, ¬p ∴ q</td><td>If p or q, and not p, then q</td></tr><tr><td>Addition</td><td>p ∴ p∨q</td><td>If p, then p or q</td></tr><tr><td>Simplification</td><td>p∧q ∴ p</td><td>If p and q, then p</td></tr><tr><td>Conjunction</td><td>p, q ∴ p∧q</td><td>If p and q separately, then p and q together</td></tr></table>	discrete-math
+
+Quantifier Rules	<table><tr><td>Rule Name</td><td>Form</td><td>Conditions</td></tr><tr><td>Universal Instantiation</td><td>∀xP(x) ∴ P(c)</td><td>For any element c in domain</td></tr><tr><td>Universal Generalization</td><td>P(c) ∴ ∀xP(x)</td><td>For arbitrary c in domain</td></tr><tr><td>Existential Instantiation</td><td>∃xP(x) ∴ P(c)</td><td>For some particular c</td></tr><tr><td>Existential Generalization</td><td>P(c) ∴ ∃xP(x)</td><td>For any element c in domain</td></tr></table>	discrete-mnath

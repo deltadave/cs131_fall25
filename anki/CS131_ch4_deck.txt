@@ -1,0 +1,71 @@
+Divisibility	If integer [$$]\huge {a \neq 0}[/$$] divides integer [$$]\huge {b}$, then there exists an integer [$$]\huge {c}[/$$] such that [$$]\displaystyle b = ac[/$$]. We write [$$]\huge {a \mid b}[/$$] and say that [$$]\huge {a}[/$$] is a divisor or factor of [$$]\huge {b}$, and [$$]\huge {b}[/$$] is a multiple of [$$]\huge {a}$.	 discrete-math number-theory divisibility
+
+Division Algorithm	For any integer [$$]\huge {a}[/$$] and positive integer [$$]\huge {d}$, there exist unique integers [$$]\huge {q}[/$$] (quotient) and [$$]\huge {r}[/$$] (remainder) such that [$$]\displaystyle a = dq + r[/$$] where [$$]\displaystyle 0 \leq r < d[/$$]. We write [$$]\huge {q = a \text{ div } d}[/$$] and [$$]\huge {r = a \text{ mod } d}$.	discrete-math number-theory division algorithm
+
+Congruence Modulo m	Integers [$$]\huge {a}[/$$] and [$$]\huge {b}[/$$] are congruent modulo [$$]\huge {m}[/$$] (written [$$]\huge {a \equiv b \pmod{m}}$) if [$$]\huge {m}[/$$] divides [$$]\huge {a - b}$, or equivalently, if [$$]\huge {a}[/$$] and [$$]\huge {b}[/$$] have the same remainder when divided by [$$]\huge {m}$.	discrete-math number-theory modular-arithmetic congruence
+
+Modular Arithmetic Properties	If [$$]\displaystyle a \equiv b \pmod{m}[/$$] and [$$]\displaystyle c \equiv d \pmod{m}[/$$], then: [$$]\displaystyle a + c \equiv b + d \pmod{m}[/$$] and [$$]\displaystyle ac \equiv bd \pmod{m}[/$$]. Addition and multiplication preserve congruences.	discrete-math number-theory modular-arithmetic
+
+Base b Expansion	Every positive integer [$$]\huge {n}[/$$] can be uniquely expressed as [$$]\displaystyle n = a_k b^k + a_{k-1} b^{k-1} + \cdots + a_1 b + a_0[/$$] where [$$]\huge {b > 1}$, [$$]\huge {0 \leq a_i < b}[/$$] for all [$$]\huge {i}$, and [$$]\huge {a_k \neq 0}$. Written as [$$]\huge {(a_k a_{k-1} \cdots a_1 a_0)_b}$.	discrete-math number-theory base-conversion representation
+
+Binary Representation	Binary (base 2) representation uses only digits 0 and 1. Each position represents a power of 2. Example: [$$]\displaystyle (1011)_2 = 1 \cdot 2^3 + 0 \cdot 2^2 + 1 \cdot 2^1 + 1 \cdot 2^0 = 11_{10}[/$$]	discrete-math number-theory binary base-conversion
+
+Hexadecimal Representation	Hexadecimal (base 16) uses digits 0-9 and A-F (where A=10, B=11, ..., F=15). Each hex digit represents 4 binary bits. Used for compact representation of binary data.	discrete-math number-theory hexadecimal base-conversion
+
+Prime Number	An integer [$$]\huge {p > 1}[/$$] is prime if its only positive divisors are 1 and [$$]\huge {p}[/$$] itself. A positive integer greater than 1 that is not prime is called composite. Note: 1 is neither prime nor composite.	discrete-math number-theory primes
+
+Fundamental Theorem of Arithmetic	Every integer greater than 1 can be written uniquely as a product of primes in nondecreasing order: [$$]\displaystyle n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}[/$$] where [$$]\huge {p_1 < p_2 < \cdots < p_k}[/$$] are primes and [$$]\huge {a_i \geq 1}$.	discrete-math number-theory primes factorization theorem
+
+Trial Division	To test if [$$]\huge {n}[/$$] is prime, check if any prime [$$]\huge {p \leq \sqrt{n}}[/$$] divides [$$]\huge {n}$. If no such prime divides [$$]\huge {n}$, then [$$]\huge {n}[/$$] is prime. Based on: if [$$]\huge {n}[/$$] is composite, it has a prime divisor [$$]\huge {\leq \sqrt{n}}$.	discrete-math number-theory primes algorithm primality-testing
+
+Sieve of Eratosthenes	Ancient algorithm to find all primes up to [$$]\huge {n}$: List integers 2 to [$$]\huge {n}$, then iteratively mark multiples of each prime as composite, starting with 2. Numbers that remain unmarked are prime.	discrete-math number-theory primes algorithm
+
+Infinitely Many Primes	There are infinitely many prime numbers. Proof by contradiction: if finitely many primes [$$]\huge {p_1, \ldots, p_n}[/$$] existed, then [$$]\huge {Q = p_1 p_2 \cdots p_n + 1}[/$$] would be prime or have a prime factor not in the list—contradiction.	discrete-math number-theory primes theorem
+
+Greatest Common Divisor (GCD)	The greatest common divisor of integers [$$]\huge {a}[/$$] and [$$]\huge {b}[/$$] (not both zero), denoted [$$]\huge {\gcd(a,b)}$, is the largest positive integer that divides both [$$]\huge {a}[/$$] and [$$]\huge {b}$.	discrete-math number-theory gcd divisibility
+
+Relatively Prime	Integers [$$]\huge {a}[/$$] and [$$]\huge {b}[/$$] are relatively prime (or coprime) if [$$]\displaystyle \gcd(a, b) = 1[/$$]. This means they share no common prime factors.	discrete-math number-theory gcd relatively-prime
+
+Least Common Multiple (LCM)	The least common multiple of positive integers [$$]\huge {a}[/$$] and [$$]\huge {b}$, denoted [$$]\huge {\text{lcm}(a,b)}$, is the smallest positive integer divisible by both [$$]\huge {a}[/$$] and [$$]\huge {b}$. Relationship: [$$]\displaystyle ab = \gcd(a,b) \cdot \text{lcm}(a,b)[/$$]	discrete-math number-theory lcm
+
+Euclidean Algorithm	Efficient algorithm for computing [$$]\displaystyle \gcd(a,b)[/$$]: Repeatedly apply division algorithm [$$]\displaystyle r_i = r_{i+1} q_{i+1} + r_{i+2}[/$$] until remainder is 0. The last nonzero remainder is the GCD. Time complexity: [$$]\huge {O(\log b)}[/$$] divisions.	discrete-math number-theory gcd algorithm euclidean-algorithm
+
+Bézout's Theorem	If [$$]\huge {a}[/$$] and [$$]\huge {b}[/$$] are positive integers, there exist integers [$$]\huge {s}[/$$] and [$$]\huge {t}[/$$] (called Bézout coefficients) such that [$$]\displaystyle \gcd(a,b) = sa + tb[/$$]. Can be found by working backwards through Euclidean algorithm.	discrete-math number-theory gcd bezout theorem linear-combination
+
+Linear Congruence	A linear congruence has the form [$$]\displaystyle ax \equiv b \pmod{m}[/$$] where [$$]\huge {m}[/$$] is a positive integer, [$$]\huge {a}[/$$] and [$$]\huge {b}[/$$] are integers, and [$$]\huge {x}[/$$] is the unknown variable to solve for.	discrete-math number-theory congruences equations
+
+Inverse Modulo m	An integer [$$]\huge {\bar{a}}[/$$] is an inverse of [$$]\huge {a}[/$$] modulo [$$]\huge {m}[/$$] if [$$]\displaystyle a\bar{a} \equiv 1 \pmod{m}[/$$]. An inverse exists if and only if [$$]\displaystyle \gcd(a,m) = 1[/$$], and is unique modulo [$$]\huge {m}$. Found using extended Euclidean algorithm.	discrete-math number-theory modular-arithmetic inverse
+
+Chinese Remainder Theorem (CRT)	For pairwise relatively prime moduli [$$]\huge {m_1, \ldots, m_n}$, the system [$$]\displaystyle x \equiv a_i \pmod{m_i}[/$$] for [$$]\huge {i = 1,\ldots,n}[/$$] has a unique solution modulo [$$]\displaystyle m = m_1 \cdots m_n[/$$]. Enables solving simultaneous congruences and efficient large integer arithmetic.	discrete-math number-theory congruences theorem crt
+
+Fermat's Little Theorem	If [$$]\huge {p}[/$$] is prime and [$$]\huge {a}[/$$] is not divisible by [$$]\huge {p}$, then [$$]\displaystyle a^{p-1} \equiv 1 \pmod{p}[/$$]. More generally, for any integer [$$]\huge {a}$: [$$]\displaystyle a^p \equiv a \pmod{p}[/$$]. Used for modular exponentiation and primality testing.	discrete-math number-theory primes theorem fermat modular-arithmetic
+
+Pseudoprime	A composite integer [$$]\huge {n}[/$$] is a pseudoprime to base [$$]\huge {a}[/$$] if [$$]\displaystyle a^{n-1} \equiv 1 \pmod{n}[/$$]. These are composite numbers that "masquerade" as primes under Fermat's test. Example: 341 is pseudoprime to base 2.	discrete-math number-theory primes pseudoprime primality-testing
+
+Carmichael Number	A composite integer that is a pseudoprime to all bases [$$]\huge {a}[/$$] relatively prime to it. These numbers pass Fermat's primality test for all valid bases despite being composite.	discrete-math number-theory primes carmichael pseudoprime
+
+Hashing Function	A function that maps large identification numbers to smaller values (memory locations). Example: [$$]\displaystyle h(k) = k \bmod m[/$$] where [$$]\huge {m}[/$$] is the hash table size. Used for efficient data retrieval.	discrete-math number-theory applications hashing modular-arithmetic
+
+Linear Congruential Generator	Pseudorandom number generator using recurrence [$$]\displaystyle x_{n+1} = (ax_n + c) \bmod m[/$$] where [$$]\huge {m}[/$$] is modulus, [$$]\huge {a}[/$$] is multiplier, [$$]\huge {c}[/$$] is increment, and [$$]\huge {x_0}[/$$] is seed. Fast but not cryptographically secure.	discrete-math number-theory applications pseudorandom-numbers
+
+Check Digit	An extra digit added to identification numbers for error detection. Example: ISBN-10 uses [$$]\displaystyle \sum_{i=1}^{10} i \cdot x_i \equiv 0 \pmod{11}[/$$] to detect single errors and transposition errors.	discrete-math number-theory applications error-detection check-digit
+
+Parity Check Bit	Error detection bit defined by [$$]\displaystyle x_{n+1} = (x_1 + x_2 + \cdots + x_n) \bmod 2[/$$]. Equals 0 for even number of 1-bits, equals 1 for odd number. Can detect odd number of errors but not even.	discrete-math number-theory applications error-detection parity
+
+Cryptography	The science of transforming information to make it unreadable without special knowledge. Includes encryption (making unreadable), decryption (recovering original), and cryptanalysis (breaking without key).	discrete-math number-theory cryptography security
+
+Private Key Cryptography	Cryptographic system where the same key is used for both encryption and decryption (symmetric). Both parties must share and protect the secret key. Examples: shift cipher, affine cipher, DES, AES.	discrete-math cryptography private-key symmetric-encryption
+
+Public Key Cryptography	Cryptographic system where encryption key is public but decryption key is private (asymmetric). Knowing encryption key doesn't reveal decryption key. Invented 1970s. Example: RSA.	discrete-math cryptography public-key asymmetric-encryption
+
+Shift Cipher (Caesar Cipher)	Classical cipher that shifts each letter by fixed amount. Encryption: [$$]\displaystyle C = (P + k) \bmod 26[/$$], Decryption: [$$]\displaystyle P = (C - k) \bmod 26[/$$] where [$$]\huge {k}[/$$] is the shift key. Easy to break by frequency analysis.	discrete-math cryptography classical-cipher caesar-cipher
+
+Affine Cipher	Classical cipher using linear transformation: Encryption [$$]\displaystyle C = (aP + b) \bmod 26[/$$], Decryption [$$]\displaystyle P = \bar{a}(C - b) \bmod 26[/$$]. Requires [$$]\displaystyle \gcd(a, 26) = 1[/$$] for inverse to exist.	discrete math cryptography classical-cipher affine-cipher
+
+RSA Cryptosystem	Most widely used public key system. Security based on difficulty of factoring large numbers. Uses modular exponentiation with modulus [$$]\huge {n = pq}[/$$] (product of large primes). Encryption: [$$]\displaystyle C = M^e \bmod n[/$$], Decryption: [$$]\displaystyle M = C^d \bmod n[/$$]	discrete-math cryptography public-key rsa asymmetric-encryption
+
+RSA Key Generation	1. Choose large primes [$$]\huge {p}$, [$$]\huge {q}$; compute [$$]\huge {n = pq}$. 2. Compute [$$]\displaystyle \phi(n) = (p-1)(q-1)[/$$] (Euler's totient). 3. Choose [$$]\huge {e}[/$$] with [$$]\displaystyle \gcd(e, \phi(n)) = 1[/$$]. 4. Find [$$]\huge {d}[/$$] with [$$]\displaystyle de \equiv 1 \pmod{\phi(n)}[/$$]. Public key: [$$]\huge {(n,e)}$, Private key: [$$]\huge {d}$.	discrete-math cryptography rsa key-generation
+
+Euler's Totient Function	[$$]\displaystyle \phi(n)[/$$] counts integers from 1 to [$$]\huge {n}[/$$] that are relatively prime to [$$]\huge {n}$. For prime [$$]\huge {p}$: [$$]\displaystyle \phi(p) = p-1[/$$]. For [$$]\huge {n = pq}[/$$] (distinct primes): [$$]\displaystyle \phi(n) = (p-1)(q-1)[/$$]. Essential for RSA cryptography.	discrete-math number-theory euler-totient rsa
+
+Modular Exponentiation	Computing [$$]\displaystyle a^n \bmod m[/$$] efficiently using repeated squaring. For RSA with prime modulus [$$]\huge {p}$, use Fermat's Little Theorem: if [$$]\huge {n = q(p-1) + r}$, then [$$]\displaystyle a^n \equiv a^r \pmod{p}[/$$]. Critical for encryption/decryption speed.	discrete math number-theory modular-arithmetic exponentiation algorithm

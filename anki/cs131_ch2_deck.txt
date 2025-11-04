@@ -1,0 +1,77 @@
+Set	An unordered collection of distinct objects called elements or members 	discrete-math sets
+
+Element/Member	An object that belongs to a set 	discrete-math sets
+
+Empty Set	The set containing no elements, denoted by [$$]\displaystyle \emptyset[/$$] or [$$]\displaystyle {}[/$$] 	discrete-math sets
+
+Subset	[$$]\displaystyle A \subseteq B[/$$] means every element of A is also an element of B 	discrete-math sets
+
+Proper Subset	[$$]\displaystyle A \subset B[/$$] means $A \subseteq B$ and $A \neq B[/$$] 	discrete-math sets
+
+Power Set	The set of all subsets of a set A, denoted [$$]\displaystyle P(A)$ $$\displaystyle |P(A)| = 2^{|A|}[/$$] 	discrete-math sets
+
+Set Union	[$$]\displaystyle A \cup B = {x | x \in A \vee x \in B}[/$$] The set of elements in A or B (or both) 	discrete-math set-operations
+
+Set Intersection	[$$]\displaystyle A \cap B = {x | x \in A \wedge x \in B}[/$$] The set of elements in both A and B 	discrete-math set-operations
+
+Set Difference	[$$]\displaystyle A - B = {x | x \in A \wedge x \notin B}[/$$] The set of elements in A but not in B 	discrete-math set-operations
+
+Set Complement	[$$]\displaystyle \overline{A} = {x \in U | x \notin A}[/$$] The set of elements in the universal set U but not in A 	discrete-math set-operations
+
+Symmetric Difference	[$$]\displaystyle A \oplus B = (A \cup B) - (A \cap B)[/$$] The set of elements in exactly one of A or B 	discrete-math set-operations
+
+Disjoint Sets	Two sets A and B are disjoint if [$$]\displaystyle A \cap B = \emptyset[/$$] 	discrete-math sets
+
+Cartesian Product	[$$]\displaystyle A \times B = {(a,b) | a \in A \wedge b \in B}[/$$] The set of all ordered pairs where the first element is from A and the second from B 	discrete-math sets
+
+De Morgan's Laws (Sets)	[$$]\displaystyle \overline{A \cap B} = \overline{A} \cup \overline{B}[/$$] [$$]\displaystyle \overline{A \cup B} = \overline{A} \cap \overline{B}[/$$] 	discrete-math set-operations identities
+
+Function	A function [$$]\displaystyle f: A \to B[/$$] assigns to each element of A exactly one element of B 	discrete-math functions
+
+Domain	The set A in a function [$$]\displaystyle f: A \to B[/$$] 	discrete-math functions
+
+Codomain	The set B in a function [$$]\displaystyle f: A \to B[/$$] 	discrete-math functions
+
+Range	The set of all images of a function: [$$]\displaystyle {f(a) | a \in A}[/$$] 	discrete-math functions
+
+Image	For [$$]\displaystyle f: A \to B[/$$] and $a \in A$, [$$]\displaystyle f(a)[/$$] is the image of a 	discrete-math functions
+
+Preimage	For [$$]\displaystyle f: A \to B[/$$] and [$$]\displaystyle b \in B[/$$], any [$$]\displaystyle a \in A[/$$] such that [$$]\displaystyle f(a) = b[/$$] is a preimage of b 	discrete-math functions
+
+One-to-One (Injective)	A function where [$$]\displaystyle f(a) = f(b) \implies a = b[/$$] Different inputs always give different outputs 	discrete-math functions
+
+Onto (Surjective)	A function where every element in the codomain is the image of at least one element in the domain [$$]\displaystyle \forall b \in B, \exists a \in A: f(a) = b[/$$] 	discrete-math functions
+
+Bijection	A function that is both one-to-one and onto A one-to-one correspondence between domain and codomain 	discrete-math functions
+
+Inverse Function	For bijection [$$]\displaystyle f: A \to B[/$$], the function [$$]\displaystyle f^{-1}: B \to A[/$$] where [$$]\displaystyle f^{-1}(b) = a[/$$] when [$$]\displaystyle f(a) = b[/$$] 	discrete-math functions
+
+Function Composition	[$$]\displaystyle (f \circ g)(x) = f(g(x))[/$$] The function that applies g first, then f 	discrete-math functions
+
+Floor Function	[$$]\displaystyle \lfloor x \rfloor[/$$] = the largest integer not exceeding x 	discrete-math functions
+
+Ceiling Function	[$$]\displaystyle \lceil x \rceil[/$$] = the smallest integer greater than or equal to x 	discrete-math functions
+
+Sequence	A function from a subset of integers (usually [$$]\displaystyle {0,1,2,...}[/$$] or [$$]\displaystyle {1,2,3,...}[/$$]) to a set S 	discrete-math sequences
+
+Arithmetic Progression	A sequence of the form [$$]\displaystyle a, a+d, a+2d, ..., a+nd, ...[/$$] where a is the initial term and d is the common difference 	discrete-math sequences
+
+Geometric Progression	A sequence of the form [$$]\displaystyle a, ar, ar^2, ..., ar^n, ...[/$$] where a is the initial term and r is the common ratio 	discrete-math sequences
+
+Recurrence Relation	An equation that expresses [$$]\displaystyle a_n[/$$] in terms of one or more previous terms 	discrete-math sequences
+
+Fibonacci Sequence	The sequence defined by [$$]\displaystyle f_n = f_{n-1} + f_{n-2}[/$$] with [$$]\displaystyle f_0 = 0, f_1 = 1[/$$] [$$]\displaystyle 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, ...[/$$] 	discrete-math sequences
+
+Summation Notation	[$$]\displaystyle  \sum_{i=m}^{n} a_i = a_m + a_{m+1} + ... + a_n[/$$] 	discrete-math summations
+
+Geometric Series Formula	[$$]\displaystyle \sum_{k=0}^{n} ar^k = \begin{cases} \frac{ar^{n+1}-a}{r-1} & \text{if } r \neq 1 \ (n+1)a & \text{if } r = 1 \end{cases}[/$$] 	discrete-math summations
+
+Multiset	An unordered collection where elements can occur more than once Elements have multiplicities indicating how many times they appear 	discrete-math sets
+
+Cardinality	The number of elements in a set, denoted [$$]\displaystyle |A|[/$$] for set A 	discrete-math sets
+
+Identity Function	The function [$$]\displaystyle \iota_A: A \to A[/$$] where [$$]\displaystyle \iota_A(x) = x[/$$] for all [$$]\displaystyle x \in A[/$$] 	discrete-math functions
+
+String	A finite sequence, often denoted [$$]\displaystyle a_1a_2...a_n[/$$] 	discrete-math sequences
+
+Empty String	The string with no terms, denoted by [$$]\displaystyle \lambda[/$$], having length zero 	discrete-math sequences

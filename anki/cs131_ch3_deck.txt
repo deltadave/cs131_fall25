@@ -1,0 +1,99 @@
+#CS131 Flashcard Deck: Key Concepts
+
+Algorithm	A finite sequence of precise instructions for performing a computation or solving a problem. Must have input, output, definiteness, correctness, finiteness, effectiveness, and generality.	discrete-math algorithms fundamentals
+
+Big-O Notation	[$$]f(x)[/$$] is [$$]O(g(x))[/$$] if [$$]|f(x)| \leq C|g(x)|[/$$] whenever [$$]x > k[/$$] for some constants [$$]C[/$$] and [$$]k[/$$]. Provides upper bound on growth rate.	discrete-math complexity-analysis asymptotic-notation
+
+Big-Omega Notation	[$$]f(x)[/$$] is [$$]\Omega(g(x))[/$$] if [$$]|f(x)| \geq C|g(x)|[/$$] whenever [$$]x > k[/$$] for some constants [$$]C > 0[/$$] and [$$]k[/$$]. Provides lower bound on growth rate.	discrete-math complexity-analysis asymptotic-notation
+
+Big-Theta Notation	[$$]f(x)[/$$] is [$$]\Theta(g(x))[/$$] if [$$]f(x)[/$$] is both [$$]O(g(x))[/$$] and [$$]\Omega(g(x))[/$$]. Functions are of the same order.	discrete-math complexity-analysis asymptotic-notation
+
+Linear Search	Sequential search algorithm examining each element until target found or list exhausted. Worst-case complexity: [$$]\Theta(n)[/$$].	discrete-math algorithms searching
+
+Binary Search	Divide-and-conquer search on sorted list, repeatedly halving search space. Requires sorted input. Worst-case complexity: [$$]\Theta(\log n)[/$$].	discrete-math algorithms searching
+
+Bubble Sort	Sorting algorithm using successive passes, comparing and swapping adjacent elements. Complexity: [$$]\Theta(n^2)[/$$] with [$$]\frac{(n-1)n}{2}[/$$] comparisons.	discrete-math algorithms sorting
+
+Insertion Sort	Sorting algorithm inserting each element into correct position among previously sorted elements. Complexity: [$$]\Theta(n^2)[/$$].	discrete-math algorithms sorting
+
+Greedy Algorithm	Algorithm making locally optimal choice at each step according to specified criterion. May not always produce globally optimal solution.	discrete-math algorithms paradigms optimization
+
+Brute Force Algorithm	Straightforward algorithm solving problem directly from statement without clever optimizations. Often inefficient but simple to implement.	discrete-math algorithms paradigms
+
+Time Complexity	Measure of operations required by algorithm as function of input size. Analyzed for worst-case, average-case, and best-case scenarios.	discrete-math complexity-analysis performance
+
+Worst-Case Complexity	Maximum number of operations needed to solve problem of given size. Most commonly analyzed complexity measure.	discrete-math complexity-analysis performance
+
+Average-Case Complexity	Average number of operations over all possible inputs of given size. Often more complex to analyze than worst-case.	discrete-math complexity-analysis performance
+
+Tractable Problem	Problem solvable with polynomial (or better) worst-case time complexity. Expected to be solvable for reasonable input sizes.	discrete-math complexity-theory computability
+
+Intractable Problem	Problem requiring more than polynomial worst-case time. Usually impractical for large inputs.	discrete-math complexity-theory computability
+
+Polynomial Complexity	Algorithm with time complexity [$$]\Theta(n^b)[/$$] where [$$]b \geq 1[/$$] is integer. Considered efficient.	discrete-math complexity-analysis
+
+Exponential Complexity	Algorithm with time complexity [$$]\Theta(b^n)[/$$] where [$$]b > 1[/$$]. Generally impractical for large [$$]n[/$$].	discrete-math complexity-analysis
+
+Logarithmic Complexity	Algorithm with time complexity [$$]\Theta(\log n)[/$$]. Very efficient, characteristic of divide-and-conquer algorithms.	discrete-math complexity-analysis
+
+Linear Complexity	Algorithm with time complexity [$$]\Theta(n)[/$$]. Processes each input element constant number of times.	  discrete-math complexity-analysis
+
+Quadratic Complexity	 Algorithm with time complexity [$$]\Theta(n^2)[/$$]. Often involves nested loops over input.	  discrete-math complexity-analysis
+
+P versus NP Problem	Open question whether every problem whose solution can be verified in polynomial time (NP) can also be solved in polynomial time (P). One of Millennium Prize Problems.	  discrete-math complexity-theory open-problems
+
+NP-Complete	Class of problems such that if any NP-complete problem has polynomial-time solution, all NP problems do. Includes satisfiability problem.	  discrete-math complexity-theory
+
+Solvable Problem	Problem for which algorithm exists to solve it. Opposite of unsolvable.	discrete-math computability
+
+Unsolvable Problem	Problem for which no algorithm can solve it. Halting problem is classic example.	  discrete-math computability turing
+
+Witnesses	 Constants [$$]C[/$$] and [$$]k[/$$] establishing Big-O relationship: [$$]|f(x)| \leq C|g(x)|[/$$] whenever [$$]x > k[/$$]. Multiple witness pairs possible.	  discrete-math complexity-analysis asymptotic-notation
+
+Algorithmic Paradigm	General approach for constructing algorithms based on particular concept. Examples: brute force, divide-and-conquer, greedy, dynamic programming.	  discrete-math algorithms design-patterns
+
+Matrix Multiplication Complexity	Standard algorithm for multiplying [$$]n \times n[/$$] matrices: [$$]O(n^3)[/$$] multiplications and additions. More efficient algorithms exist.	  discrete-math algorithms linear-algebra
+
+Factorial Complexity	Algorithm with time complexity [$$]\Theta(n!)[/$$]. Extremely inefficient; only practical for very small [$$]n[/$$].	  discrete-math complexity-analysis
+
+String Matching	Problem of finding occurrences of pattern string within text string. Applications in text editing, bioinformatics, search engines.	  discrete-math algorithms strings
+
+Naive String Matcher	Brute-force string matching checking all possible shifts. Used as baseline for more sophisticated algorithms.	  discrete-math algorithms strings
+
+Polynomial Dominance Theorem	If [$$]f(x) = a_n x^n + \cdots + a_0[/$$] with [$$]a_n \neq 0[/$$], then [$$]f(x)[/$$] is [$$]\Theta(x^n)[/$$]. Leading term determines polynomial order.	  discrete-math complexity-analysis theorems
+
+Definiteness	 Algorithm property requiring each step to be precisely defined. One of essential algorithm properties.	  discrete-math algorithms fundamentals
+
+Effectiveness	 Algorithm property requiring each step performable exactly in finite time. One of essential algorithm properties.	  discrete-math algorithms fundamentals
+
+Finiteness	Algorithm property requiring termination after finite steps for any valid input. One of essential algorithm properties.	  discrete-math algorithms fundamentals
+
+Correctness	Algorithm property requiring correct output for each valid input set. One of essential algorithm properties.	  discrete-math algorithms fundamentals
+
+Generality	Algorithm property requiring applicability to all problems of desired form, not just specific inputs. One of essential algorithm properties.	  discrete-math algorithms fundamentals
+
+Pseudocode	Informal high-level description of algorithm using structured conventions. Bridge between natural language and programming languages.	  discrete-math algorithms documentation
+
+Cashier's Algorithm	Greedy algorithm making change using largest denomination coins first. Optimal for US coins; may not be optimal for arbitrary denominations.	  discrete-math algorithms greedy-algorithms
+
+Interval Scheduling Problem	Optimization problem scheduling maximum number of non-overlapping intervals. Solvable optimally by greedy algorithm using earliest finish time.	  discrete-math algorithms optimization scheduling
+
+Linearithmic Complexity	Algorithm with time complexity [$$]\Theta(n \log n)[/$$]. Characteristic of efficient sorting algorithms like merge sort.	  discrete-math complexity-analysis
+
+Halting Problem	Problem of determining whether arbitrary program with given input will halt or run forever. Proven unsolvable by Alan Turing.	  discrete-math computability turing unsolvable-problems
+
+Growth Rate Hierarchy	For positive integers: [$$]1 < \log n < n < n \log n < n^2 < 2^n < n![/$$]. Each function is [$$]O[/$$] of the next.	  discrete-math complexity-analysis ordering
+
+Space Complexity	Amount of computer memory required by algorithm to solve problem of given size. Complementary measure to time complexity.	  discrete-math complexity-analysis memory
+
+Sum of Functions Theorem	If [$$]f_1(x)[/$$] is [$$]O(g_1(x))[/$$] and [$$]f_2(x)[/$$] is [$$]O(g_2(x))[/$$], then [$$](f_1 + f_2)(x)[/$$] is [$$]O(g(x))[/$$] where [$$]g(x) = \max(|g_1(x)|, |g_2(x)|)[/$$].	  discrete-math complexity-analysis theorems
+
+Product of Functions Theorem	If [$$]f_1(x)[/$$] is [$$]O(g_1(x))[/$$] and [$$]f_2(x)[/$$] is [$$]O(g_2(x))[/$$], then [$$](f_1 f_2)(x)[/$$] is [$$]O(g_1(x)g_2(x))[/$$].	  discrete-math complexity-analysis theorems
+
+Selection Sort	Sorting algorithm finding minimum element in unsorted portion and placing at front. Complexity: [$$]\Theta(n^2)[/$$].	  discrete-math algorithms sorting
+
+Constant Complexity	Algorithm with time complexity [$$]\Theta(1)[/$$]. Running time independent of input size.	  discrete-math complexity-analysis
+
+Cook-Levin Theorem	Theorem proving satisfiability problem is NP-complete. First problem shown to be NP-complete, proved independently by Stephen Cook and Leonid Levin.	  discrete-math complexity-theory np-completeness
+
+Best-Case Complexity	Minimum number of operations needed to solve problem of given size. Least commonly analyzed complexity measure.	  discrete-math complexity-analysis performance
